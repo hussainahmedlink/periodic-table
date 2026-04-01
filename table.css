@@ -1,0 +1,35 @@
+ .ptable{
+    border-collapse:collapse ;
+}
+table{
+    animation: hello;
+    animation-iteration-count:1 ;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-out;
+
+}
+ 
+
+.ptable td, 
+.ptable th {
+  border: 1px double black;
+  padding: 8px;
+  text-align: center;
+}
+body{
+    background-color: gray;
+    display: grid;
+    justify-content:center ;
+    margin: 100px;
+    
+}
+td{
+    color: white;
+    font-size: large;
+    font-style:oblique;
+}
+
+@keyframes hello{
+    from{transform: rotate(0deg) translate(-500px, -500px);}
+    to{transform: translateY(500px) skew(20deg,20deg);}
+}
